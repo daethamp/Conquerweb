@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <title>Document</title>
+
+  <style>
+
+.contact-section {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('img1.jpg') no-repeat center center/cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+.contact-text-box {
+  background-color: rgba(255, 255, 255, 0.2); 
+  padding: 1.5rem 2rem;
+  border-radius: 5px;
+  margin-bottom: 2rem;
+}
+
+
+.contact-section h2,
+.contact-section p,
+.contact-section .form-label {
+    color: white !important;
+}
+
+
+.contact-form-input {
+  
+  background-color: rgba(255, 255, 255, 0.2) !important;
+  
+  border: 1px solid rgba(255, 255, 255, 0.4) !important;
+  
+  color: white !important;
+  
+}
+
+
+.contact-form-input::placeholder {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+
+.contact-form-input:focus {
+  background-color: rgba(255, 255, 255, 0.3) !important; 
+  border-color: #fff !important;
+  box-shadow: 0 0 0 0.25rem rgba(255, 255, 255, 0.25) !important;
+}
+
+
+.btn-send-dark {
+  background-color: #343a40;
+  border-color: #343a40;
+  color: white;
+}
+.btn-send-dark:hover {
+  background-color: #23272b;
+  border-color: #1d2124;
+}
+
+.navbar-nav .nav-link {
+  color: white !important; 
+  border: 1px solid white; 
+  padding: 8px 15px;      
+  margin: 0 5px;          
+  border-radius: 0;       
+  transition: all 0.3s ease; 
+}
+
+.navbar-nav .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.1); 
+  border-color: #eee;
+}
+
+.navbar {
+  background-color: #343a40 !important;
+}
+</style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand justify-content-center navbar-dark bg-dark">
+    <ul class="navbar-nav">
+      <li class="nav-item"><a class="nav-link" href="">Homepage</a></li>
+      <li class="nav-item"><a class="nav-link" href="">About Us</a></li>
+      <li class="nav-item"><a class="nav-link" href="">Services</a></li>
+      <li class="nav-item"><a class="nav-link" href="">Contact</a></li>
+      <li class="nav-item"><a class="nav-link" href="">External</a></li>
+    </ul>
+  </nav>
+
+
+  <header class="bg-dark text-white text-center d-flex align-items-center"
+    style="background: url('img1.jpg') no-repeat center center/cover; height: 100vh;">
+    <div class="container">
+      <h1 class="display-3 fw-bold">CONQUER</h1>
+      <p class="lead">Simple Bootstrap Template</p>
+   </div>
+  </header>
+
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="card h-100 text-center">
+            <img src="img2.jpg" alt="bootstrap" class="card-img-top" style="width: 100%;" height="250px">
+            <div class="card-body">
+              <h5 class="card-title" style="text-align: left; color: green;">Bootstrap v5.1.0</h5>
+              <p style="text-align: left;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Et sunt iste magni
+                doloremque vitae,
+                repudiandae inventore, harum eos assumenda voluptas tenetur possimus quasi obcaecati aperiam
+                numquam commodi? Assumenda, reprehenderit nesciunt.</p>
+              <a href="#" class="btn btn-success">Button Green</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="card h-100 text-center">
+            <img src="img3.jpg" alt="Responsive Design" class="card-img-top" style="width: 100%;" height="250px">
+            <div class="card-body">
+              <h5 class="card-title" style="text-align: left; color: blue;">Responsive Design</h5>
+              <p class="card-text" style="text-align: left;">Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                Dolores doloremque error quos est ad quod assumenda, cupiditate cumque perspiciatis rem voluptates nemo
+                quae mollitia asperiores similique ipsa architecto. Vitae, quis!</p>
+              <a href="#" class="btn btn-primary">See Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="card h-100 text-center">
+            <img src="img4.jpg" alt="Parallax" class="card-img-top" style="width: 100%;" height="250px">
+            <div class="card-body">
+              <h5 class="card-title" style="text-align: left; color: red;">Parallax Layout</h5>
+              <p class="card-text" style="text-align: left;">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                Hic, dolorum quaerat vitae repellat ad similique omnis veritatis libero necessitatibus excepturi
+                exercitationem magnam nulla numquam quisquam. Numquam est provident laborum sit?</p>
+              <a href="#" class="btn btn-danger">Button Red</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-light" style="padding-bottom: 40px;">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card h-100 text-center">
+            <img src="img5.jpg" alt="" class="card-img-top" style="width: 100%;" height="300px">
+            <div class="card-body">
+              <h5 class="card-title">Two Column Left Side</h5>
+              <p style="text-align: left;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Amet explicabo
+                accusantium impedit quam est voluptatum quidem modi id officiis iusto odit sed quia, quo quaerat
+                molestias cupiditate, reiciendis itaque minus?</p>
+
+            </div>
+          </div>
+       </div>
+        <div class="col-md-6">
+          <div class="card h-100 text-center">
+            <img src="img6.jpg" class="card-img-top" alt="" style="width: 100%;" height="300px">
+            <div class="card-body">
+              <h5 class="card-title">Two Column Right Side</h5>
+              <p class="card-text" style="text-align: left;">Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                Commodi corporis sequi doloremque similique ad quae ullam debitis sit temporibus quaerat. Voluptatibus
+                ipsam numquam esse consectetur nam mollitia necessitatibus saepe explicabo!</p>
+              <a href="#" class="btn btn-outline-dark">Read More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="text-white text-center py-5 d-flex align-items-center"
+    style="background: url(img7.jpg) no-repeat center center/cover; height: 40vh;">
+    <div class="container">
+      <h2>Our Services</h2>
+      <p class="lead">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae consectetur delectus magni
+        porro esse culpa, unde nulla quo suscipit explicabo repellendus dolorum iusto laboriosam possimus alias
+        assumenda harum distinctio aliquam!</p>
+    </div>
+  </section>
+
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-sm-6 col-md-3">
+          <div class="card h-100 text-center">
+            <img src="img8.jpg" class="card-img-top" alt="" style="width: 100%;" height="300px">
+            <div class="card-body">
+              <h5 class="card-title">Column One</h5>
+              <p class="card-text" style="text-align: left;">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Facere itaque recusandae dolore iste ea perferendis incidunt? Neque harum provident qui ullam possimus
+                aliquid cum! Consequuntur accusamus quod exercitationem harum mollitia.</p>
+
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card h-100 text-center">
+            <img src="img9.jpg" class="card-img-top" alt="" style="width: 100%;" height="300px">
+            <div class="card-body">
+              <h5 class="card-title">Column Two</h5>
+              <p class="card-text" style="text-align: left;">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Facere itaque recusandae dolore iste ea perferendis incidunt? Neque harum provident qui ullam possimus
+                aliquid cum! Consequuntur accusamus quod exercitationem harum mollitia.</p>
+              <a href="#" class="btn btn-outline-dark">Read More</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card h-100 text-center">
+            <img src="img10.jpg" class="card-img-top" alt="" style="width: 100%;" height="300px">
+            <div class="card-body">
+              <h5 class="card-title">Column Three</h5>
+              <p class="card-text" style="text-align: left;">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Facere itaque recusandae dolore iste ea perferendis incidunt? Neque harum provident qui ullam possimus
+                aliquid cum! Consequuntur accusamus quod exercitationem harum mollitia.</p>
+
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card h-100 text-center">
+            <img src="image1.jpg" class="card-img-top" alt="" style="width: 100%;" height="300px">
+            <div class="card-body">
+              <h5 class="card-title">Column Four</h5>
+              <p class="card-text" style="text-align: left;">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Facere itaque recusandae dolore iste ea perferendis incidunt? Neque harum provident qui ullam possimus
+                aliquid cum! Consequuntur accusamus quod exercitationem harum mollitia.</p>
+              <a href="#" class="btn btn-outline-dark">Read More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-light" style="padding-bottom: 40px;">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12">
+          <div class="card h-80 text-center">
+            <img src="image2.jpg" class="card-img-top" alt="" style="height: 70vh">
+            <div class="card-body" style="text-align: start;">
+              <h5 class="card-title">One Big Column</h5>
+              <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius ad consectetur
+                perspiciatis iusto id nulla consequatur tempora nam. Laudantium possimus ducimus praesentium, fuga est
+                temporibus totam consequuntur commodi cum architecto. Lorem ipsum dolor sit amet consectetur adipisicing
+                elit. Pariatur neque odit, fugit sequi inventore iure molestias consequatur magnam aliquid vel,
+                quibusdam nobis assumenda architecto dolorum ab. Tempore magnam fuga iure.</p>
+              <a href="#" class="btn btn-outline-dark">Read More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section">
+  <div class="container d-flex justify-content-center align-items-center py-5">
+    <div class="col-12 col-md-8 col-lg-6 text-white text-center">
+
+      <h2 class="text-white mb-4">Contact Form</h2>
+
+      <div class="contact-text-box">
+        <p class="mb-0">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus quas alias eum. Aut sequi, officia eos laboriosam itaque facilis cum sapiente perferendis voluptatem culpa in exercitationem veniam, cumque vel? Eligendi!
+          
+        </p>
+      </div>
+      <form class="text-start">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="mb-4">
+              <input type="text" class="form-control contact-form-input" id="name" placeholder="Name">
+            </div>
+            <div class="mb-4">
+              <input type="email" class="form-control contact-form-input" id="email" placeholder="Email">
+            </div>
+            <div class="mb-4">
+              <input type="text" class="form-control contact-form-input" id="subject" placeholder="Subject">
+            </div>
+          </div>
+
+          <div class="col-md-6 d-flex flex-column">
+            <div class="mb-4 flex-grow-1">
+              <textarea class="form-control contact-form-input h-100" id="message" rows="6"
+                placeholder="Your message here..."></textarea>
+            </div>
+            <div class="text-start">
+              <button type="submit" class="btn btn-send-dark">Send</button>
+            </div>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+    integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>
